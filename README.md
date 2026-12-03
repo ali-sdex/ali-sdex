@@ -1,5 +1,4 @@
-
-# 👨‍💻 Hi, I'm Alireza 👋
+# 👨‍💻 Hi, I'm Alireza
 
 ### Python Developer | Network Engineer | Cybersecurity Enthusiast
 
@@ -17,65 +16,131 @@
 
 I'm Alireza, a technology enthusiast passionate about **Python development, network engineering, cybersecurity, and automation**.
 
-I build tools, develop automation scripts, explore security concepts, and manage complex IT infrastructures.
+I enjoy building tools, developing automation scripts, exploring security concepts, and finding smarter ways to manage complex IT infrastructures.
 
 - 🐍 Python Development & Backend Programming
 - 🌐 Network Engineering & Infrastructure Management
 - 🔐 Cybersecurity & Security Research
-- ⚡ Bash, PowerShell & Python Scripting
+- ⚡ Scripting & Infrastructure Automation
 - 📱 Jailbreaking & System Customization
-- 🤖 Telegram Bots & Automation
-- 🛠️ Infrastructure Monitoring & Management
+- 🛠️ Exploring Technologies & Solving Technical Challenges
 
-<br>
+---
 
 ## 🛠️ Skills & Tools
 
 **Languages & Scripting:**
 
-Python, Bash, SQL, PowerShell, C++, JavaScript
-
-**Frameworks & Platforms:**
-
-Frappe, ERPNext, Selenium, VMware, Nginx, Apache
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,powershell,js,cpp">
+</p>
 
 **Security & Research:**
 
-Cybersecurity, Network Security, Vulnerability Analysis, System Hardening, Jailbreaking
-
-**Networking & Monitoring:**
-
-Zabbix, NetBox, Oxidized, Asterisk, Linux Administration, Network Automation
-
-<br>
-
-## ⚡ Achievements & Highlights
-
-- Developed **Telegram bots** with dynamic command handling
-- Worked on **network automation** using NetBox, Oxidized, and Zabbix
-- Automated infrastructure using **Bash, PowerShell, and Python**
-- Worked with **Frappe Framework and ERPNext**
-- Experienced in **VMware, Linux, Windows Server, and Active Directory**
-- Interested in **Cybersecurity and Security Research**
-
-<br>
-
-## 🧩 Technologies That I Use
-
-<p align="center">
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"></a>
-  <a href="https://frappeframework.com/"><img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white"></a>
-  <a href="https://erpnext.com/"><img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white"></a>
-  <a href="https://www.zabbix.com/"><img src="https://img.shields.io/badge/Zabbix-%23E60000.svg?style=for-the-badge&logo=zabbix&logoColor=white"></a>
-  <a href="https://netboxlabs.com/"><img src="https://img.shields.io/badge/NetBox-%231b1b1b.svg?style=for-the-badge"></a>
-  <a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"></a>
-  <a href="https://www.selenium.dev/"><img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"></a>
-  <a href="https://www.vmware.com/"><img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"></a>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"></a>
-  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,kali">
 </p>
 
-<br>
+- Cybersecurity Fundamentals
+- Security Research & Vulnerability Analysis
+- Network Security
+- System Hardening
+- Jailbreaking & System Customization
+- Security Automation
+
+**Networking & Infrastructure:**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,apache">
+</p>
+
+- Network Administration
+- Network Automation
+- VMware Infrastructure
+- Windows Server & Active Directory
+- Linux Server Administration
+- Infrastructure Monitoring
+
+**Frameworks & Platforms:**
+
+<p align="center">
+  <a href="https://frappeframework.com">
+    <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white">
+  </a>
+  <a href="https://erpnext.com">
+    <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white">
+  </a>
+  <a href="https://www.selenium.dev">
+    <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white">
+  </a>
+  <a href="https://git-scm.com">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  </a>
+</p>
+
+- Frappe Framework & ERPNext
+- REST API Development
+- Telegram Bot Development
+- SQL Databases
+- Web Automation
+- Backend Development
+
+---
+
+## ⚡ Areas of Work
+
+| Area | Focus |
+|---|---|
+| 🐍 Python Development | Bots, APIs & Backend Services |
+| 🔐 Cybersecurity | Security Research & Network Security |
+| ⚡ Scripting | Bash, PowerShell & Python Automation |
+| 🌐 Networking | Infrastructure & Network Administration |
+| 📊 Monitoring | Zabbix, NetBox & Oxidized |
+| 📱 Jailbreaking | System Customization & Exploration |
+| 🖥️ Virtualization | VMware & Virtual Infrastructure |
+| ⚙️ Business Platforms | Frappe & ERPNext |
+
+---
+
+## 🧩 Technologies I Work With
+
+<p align="center">
+  <a href="https://www.python.org">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  </a>
+  <a href="https://www.gnu.org/software/bash/">
+    <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
+  </a>
+  <a href="https://learn.microsoft.com/powershell/">
+    <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
+  </a>
+  <a href="https://frappeframework.com">
+    <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white">
+  </a>
+  <a href="https://erpnext.com">
+    <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white">
+  </a>
+  <a href="https://www.zabbix.com">
+    <img src="https://img.shields.io/badge/Zabbix-DC382D?style=for-the-badge&logo=zabbix&logoColor=white">
+  </a>
+  <a href="https://netboxlabs.com">
+    <img src="https://img.shields.io/badge/NetBox-00A4CC?style=for-the-badge&logo=netbox&logoColor=white">
+  </a>
+  <a href="https://www.oxidized.org">
+    <img src="https://img.shields.io/badge/Oxidized-64748B?style=for-the-badge">
+  </a>
+  <a href="https://www.vmware.com">
+    <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white">
+  </a>
+  <a href="https://www.kali.org">
+    <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+  </a>
+  <a href="https://www.selenium.dev">
+    <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white">
+  </a>
+</p>
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -88,20 +153,20 @@ Zabbix, NetBox, Oxidized, Asterisk, Linux Administration, Network Automation
   <img src="https://streak-stats.demolab.com?user=ali-sdex&theme=tokyonight&hide_border=true" width="70%">
 </p>
 
-<br>
+---
 
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/ali-sdex">
-    <img src="https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="mailto:alireza.bolandi.c@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
 
-<br>
+---
 
 <p align="center">
   <i>"Automate what you can. Secure what you build. Never stop exploring."</i>
