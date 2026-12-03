@@ -1,9 +1,9 @@
-# 👨‍💻 Hi, I'm Alireza
+# 👨‍💻 Hi, I'm SdeX
 
 ### Python Developer | Network Engineer | Cybersecurity Enthusiast
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:06b6d4&height=200&section=header&text=ALIREZA&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CODE%20%7C%20SECURE%20%7C%20AUTOMATE&descAlignY=58&descSize=18" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:06b6d4&height=200&section=header&text=SdeX&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CODE%20%7C%20SECURE%20%7C%20AUTOMATE&descAlignY=58&descSize=18" width="100%">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-I'm Alireza, a technology enthusiast passionate about **Python development, network engineering, cybersecurity, and automation**.
+I'm SdeX, a technology enthusiast passionate about **Python development, network engineering, cybersecurity, and automation**.
 
 I enjoy building tools, developing automation scripts, exploring security concepts, and finding smarter ways to manage complex IT infrastructures.
 
@@ -161,7 +161,7 @@ I enjoy building tools, developing automation scripts, exploring security concep
   <a href="https://github.com/ali-sdex">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <a href="mailto:alireza.bolandi.c@gmail.com">
+  <a href="mailto:alisdex8@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
